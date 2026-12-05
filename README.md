@@ -9,6 +9,9 @@ I'm a **Software Developer** passionate about building robust systems and design
 - [**graphics.gd**](https://github.com/quaadgras/graphics.gd)  
   My flagship project — check it out for powerful graphics development in Go!
 
+- [**compiler.gd**](https://github.com/quaadgras/compiler.gd)
+  An alternative C/Go compiler that's memory-safe, supports smaller wasm and avoids allocations.
+
 ---
 
 ## 🛠️ What I Do
